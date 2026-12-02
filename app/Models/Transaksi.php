@@ -19,6 +19,6 @@ class Transaksi extends Model
 
     public function barang(): BelongsTo
     {
-        return $this->belongsTo(Barang::class);
+        return $this->belongsTo(BarangModel::class);
     }
 }
