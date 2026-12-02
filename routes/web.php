@@ -8,6 +8,7 @@ use App\Http\Controllers\DashboardController;
 
 Route::get('/', [BarangController::class, 'katalog'])->name('katalog');
 
+
 Route::middleware('guest')->group(function () {
     Route::get('/login', [AuthController::class, 'form'])->name('login');
     Route::post('/login', [AuthController::class, 'login'])->name('login.proses');
